@@ -1,0 +1,20 @@
+Se registró un reporte utilizando la ruta POST /reportes con la siguiente información:
+
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+Al consultar la ruta GET /reportes, el sistema devuelve la lista de reportes almacenados en memoria.
+
+Ejemplo de respuesta:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Esto demuestra que la API permite registrar y consultar reportes correctamente.
